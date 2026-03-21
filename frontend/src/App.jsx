@@ -5,8 +5,9 @@ import EmotionIndicator from './components/EmotionIndicator';
 import MusicSuggestions from './components/MusicSuggestions';
 import EmotionHistoryChart from './components/EmotionHistoryChart';
 
-// API base URL
-const API_URL = 'http://127.0.0.1:5000';
+// API base URL - empty string for relative calls on Vercel
+const API_URL = ''; 
+
 
 const emotionThemes = {
   Happy: 'bg-gradient-to-br from-yellow-200 via-amber-100 to-orange-100 text-amber-900 font-medium',
